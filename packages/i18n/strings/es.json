@@ -1,0 +1,1387 @@
+{
+  "test": {
+    "default": "test",
+    "long": "This is a long test string. You MUST NEVER see this in the UI. My favorite fruit is {fruit} because it has the color of {color}. I like it so much that I will say its name 3 times! {fruit}! {fruit}! {fruit}! Once again, it's {color}, not {not_color}.",
+    "fox": "El rápido zorro marrón salta sobre el perro perezoso."
+  },
+  "common": {
+    "name": "BlitzKit",
+    "units": {
+      "m": "{value}m",
+      "mm": "{value}mm",
+      "deg": "{value}°",
+      "hp": "{value}hp",
+      "x": "x{value}",
+      "percentage": "{value}%",
+      "deg_s": "{value}°/s",
+      "plus": "+{value}"
+    },
+    "gun_types": {
+      "auto_loader": "Auto cargador",
+      "auto_reloader": "Auto recargador",
+      "regular": "Regular"
+    },
+    "shells": {
+      "ap": "AP",
+      "ap_cr": "APCR",
+      "hc": "HEAT",
+      "he": "AE"
+    },
+    "player_count_period": {
+      "total": "Total",
+      "d_120": "Últimos 120 días",
+      "d_90": "Últimos 90 días",
+      "d_60": "Últimos 60 días",
+      "d_30": "El mes pasado",
+      "d_7": "La semana pasada",
+      "d_1": "Ayer"
+    },
+    "branches": {
+      "local": "DEV",
+      "dev": "Beta",
+      "opentest": "Prueba Abierta",
+      "preview": "Avance"
+    },
+    "locales": {
+      "en": "Ingles",
+      "es": "Español",
+      "pt": "Portugués",
+      "ru": "Ruso",
+      "uk": "Ucraniano",
+      "zh": "Chino",
+      "ja": "Japones",
+      "fr": "Francés",
+      "pl": "Polaco"
+    },
+    "wn8_percentile": {
+      "0": "Muy malo",
+      "1": "Malo",
+      "2": "Inferior al promedio",
+      "3": "Promedio",
+      "4": "Superior al promedio",
+      "5": "Bueno",
+      "6": "Muy bueno",
+      "7": "Genial",
+      "8": "Unicum",
+      "9": "Súper unicum"
+    },
+    "bkni_percentile": {
+      "0": "Súper malum",
+      "1": "Malum",
+      "2": "Muy malo",
+      "3": "Malo",
+      "4": "Inferior al promedio",
+      "5": "Promedio",
+      "6": "Superior al promedio",
+      "7": "Bueno",
+      "8": "Muy bueno",
+      "9": "Unicum",
+      "10": "Súper Unicum"
+    },
+    "nations": {
+      "ussr": "U.R.S.S",
+      "germany": "Alemania",
+      "usa": "EE. UU.",
+      "china": "China",
+      "uk": "R. U.",
+      "france": "Francia",
+      "japan": "Japón",
+      "european": "Nación europea",
+      "other": "Nación híbrida"
+    },
+    "nations_adjectives": {
+      "ussr": "URSS",
+      "germany": "Alemán",
+      "usa": "EE. UU.",
+      "china": "Chino",
+      "uk": "R. U.",
+      "france": "Francés",
+      "japan": "Japonés",
+      "european": "Europeo",
+      "other": "Híbrido"
+    },
+    "tank_class_short": {
+      "-1": "no reconocido",
+      "0": "Ligero",
+      "1": "Medio",
+      "2": "Pesado",
+      "3": "Cazacarro"
+    },
+    "tank_class_short_plural_lowercase": {
+      "0": "ligeros",
+      "1": "medios",
+      "2": "pesados",
+      "3": "Cazacarros"
+    },
+    "tank_class_medium": {
+      "-1": "no reconocido",
+      "0": "Ligero",
+      "1": "Medio",
+      "2": "Pesado",
+      "3": "Cazacarro"
+    },
+    "tree_type": {
+      "-1": "no reconocido",
+      "0": "Árbol tecnológico",
+      "1": "Prémium",
+      "2": "Coleccionista"
+    },
+    "regions": {
+      "normal": {
+        "com": "Norteamérica",
+        "eu": "Europa",
+        "asia": "Asia-Pacífico"
+      },
+      "short": {
+        "com": "NA",
+        "eu": "Europa",
+        "asia": "APAC - ASIA"
+      }
+    },
+    "leagues": {
+      "diamond": "Diamante",
+      "platinum": "Platino",
+      "gold": "Oro",
+      "silver": "Plata",
+      "bronze": "Bronce"
+    },
+    "composite_stats": {
+      "normalized_damage_dealt": "Daño",
+      "normalized_damage_received": "Daño recibido",
+      "normalized_deaths": "Tasa de muertes",
+      "normalized_frags": "Bajas",
+      "normalized_hits": "Aciertos",
+      "normalized_losses": "Tasa de derrotas",
+      "normalized_misses": "Fallos",
+      "normalized_shots": "Disparos",
+      "normalized_spotted": "Disparos",
+      "normalized_survived_battles": "Tasa de supervivencia",
+      "normalized_win_and_survived": "Tasa de victorias y supervivencia",
+      "normalized_wins": "Tasa de victorias",
+      "normalized_xp": "EXP",
+      "normalized_battle_life_time": "Tiempo de batalla",
+      "cumulative_accuracy": "Precisión",
+      "cumulative_battles": "Batallas",
+      "cumulative_capture_points": "Puntos de captura totales",
+      "cumulative_damage_dealt": "Daño total",
+      "cumulative_damage_ratio": "Relación de daño",
+      "cumulative_damage_received": "Daño total recibido",
+      "cumulative_deaths": "Muertes totales",
+      "cumulative_dropped_capture_points": "Total de puntos de captura perdidos",
+      "cumulative_frags": "Bajas totales",
+      "cumulative_hits": "Aciertos totales",
+      "cumulative_inaccuracy": "Imprecisión",
+      "cumulative_kills_to_death_ratio": "Relación bajas-muertes",
+      "cumulative_losses": "Derrotas",
+      "cumulative_misses": "Fallos totales",
+      "cumulative_shots": "Disparos totales",
+      "cumulative_spotted": "Total de tanques detectados",
+      "cumulative_survived_battles": "Batallas sobrevividas",
+      "cumulative_win_and_survived": "Batallas ganadas y sobrevividas",
+      "cumulative_wins": "Victorias",
+      "cumulative_xp": "EXP total",
+      "cumulative_wn8": "WN8",
+      "cumulative_battle_life_time": "Tiempo total de batalla"
+    }
+  },
+  "bot": {
+    "common": {
+      "errors": {
+        "clan_not_found": "# Could not find clan\nCouldn't find \"{search}\". Try selecting a clan from the search result.",
+        "player_not_found": "# Could not find user\nI couldn't find user \"{search}\". Try picking an user from the search result, typing in a valid username, or using the `/link` command.",
+        "player_not_linked": "# Usa `/vincular` para empezar\n¡No sé quién eres, pero puedes decírmelo hoy!",
+        "tank_name_not_found": "# Tank not found\nCould not find tank by the name \"{search}\".",
+        "tank_id_not_found": "# Tank not found\nCould not find tank by the ID \"{search}\". Try typing the name of the tank instead of a number.",
+        "no_tank_stats": "# No hay estadísticas de tanque disponibles\nEste jugador no tiene estadísticas disponibles. Este podría no ser el jugador que estás buscando.",
+        "get_help": "Servidor de ayuda de Discord",
+        "uncaught_error": "# ¡Blitzkrieg sufrió un error!\nLo sentimos mucho. Siéntete libre de [unirte al servidor oficial de Discord](https://discord.gg/nDt7AjGJQH) para obtener ayuda.",
+        "preview": "# Este comando es una vista previa\n\nSolo puedes acceder a este comando en [el servidor oficial de Discord](https://discord.gg/nDt7AjGJQH). Generalmente este comando estará disponible pronto.",
+        "query_too_small": "# Tu búsqueda es demasiado corta\nDebe ser por lo menos de 3 caracteres de largo.",
+        "query_too_long": "# Tu búsqueda es demasiado larga\nDebe ser como mucho de 100 caracteres de largo."
+      },
+      "wn8": {
+        "name": "WN8",
+        "types": {
+          "very_bad": "Muy Malo",
+          "bad": "Malo",
+          "below_average": "Debajo del Promedio",
+          "average": "Promedio",
+          "above_average": "Superior al Promedio",
+          "good": "Bueno",
+          "very_good": "Muy Bueno",
+          "great": "Excelente",
+          "unicum": "Unicum",
+          "super_unicum": "Super Unicum"
+        }
+      },
+      "subcommands": {
+        "today": {
+          "name": "Hoy",
+          "description": "Hoy"
+        },
+        "30": {
+          "name": "30",
+          "description": "30 días"
+        },
+        "60": {
+          "name": "60",
+          "description": "60 días"
+        },
+        "90": {
+          "name": "90",
+          "description": "90 días"
+        },
+        "career": {
+          "name": "carrera",
+          "description": "Carrera"
+        },
+        "custom": {
+          "name": "personalizado",
+          "description": "Rango personalizado",
+          "options": {
+            "start": {
+              "name": "comenzar",
+              "description": "Comenzar en cantidad de días pasados desde hoy"
+            },
+            "end": {
+              "name": "fin",
+              "description": "Terminar en cantidad de días pasados desde hoy"
+            }
+          }
+        }
+      },
+      "options": {
+        "clan": {
+          "name": "clan",
+          "description": "El nombre o etiqueta del clan"
+        },
+        "tank": {
+          "name": "tanque",
+          "description": "El tanque al cual conseguirle estadísticas"
+        },
+        "username": {
+          "name": "nombre de usuario",
+          "description": "El nombre de usuario de Blitz"
+        },
+        "filters": {
+          "nation": {
+            "name": "nación",
+            "description": "Nación"
+          },
+          "class": {
+            "name": "clase",
+            "description": "Clase"
+          },
+          "type": {
+            "name": "tipo",
+            "description": "Tipo"
+          }
+        },
+        "region": {
+          "name": "región",
+          "description": "Región"
+        },
+        "tier": {
+          "name": "tier",
+          "description": "Nivel",
+          "choices": {
+            "tier": "Tier {tier_1} - {tier_2}"
+          }
+        }
+      },
+      "periods": {
+        "career": "Carrera",
+        "today": "Hoy",
+        "days": "{days} days",
+        "custom": "{day_1} - {day_2} days"
+      },
+      "filters": {
+        "none": "Sin filtros",
+        "tier": "Tier {tier}"
+      },
+      "no_data": {
+        "battles_in_period": "No hay batallas jugadas en este período",
+        "battles_in_season": "No hay batallas jugadas en esta temporada",
+        "players_in_period": "No hay jugadores en este período",
+        "tanks_found": "No se encontraron tanques"
+      },
+      "buttons": {
+        "refresh": "Actualizar"
+      },
+      "hero_stats": {
+        "battles": "Batallas",
+        "winrate": "Tasa de victorias",
+        "damage": "Daño",
+        "damage_ratio": "Relación de daño",
+        "tier": "Nivel",
+        "survival": "Supervivencia",
+        "accuracy": "Precisión",
+        "kills": "Bajas"
+      }
+    },
+    "commands": {
+      "replay": {
+        "name": "repetición",
+        "description": "Mostrar resultados de la repetición"
+      },
+      "research": {
+        "name": "desarollar",
+        "description": "Enumera los gastos por investigar una línea",
+        "options": {
+          "target_tank": {
+            "name": "tanque objetivo",
+            "description": "El último tanque a investigar en la línea"
+          },
+          "starting_tank": {
+            "name": "tanque de inicio",
+            "description": "El tanque inicial en la línea (se deduce automáticamente si no se proporciona)"
+          }
+        },
+        "body": {
+          "subtitle": "Investigar",
+          "total": "Total",
+          "research": "Research: {cost}",
+          "upgrades": "Upgrades: {cost}",
+          "purchase": "Purchase: {cost}",
+          "equipment": "Equipment: {cost}",
+          "estimation": "# ¡Esto es una estimación!\n\nEsta lista podría incluir tanques ya investigados debido a la información errónea que proporciona Wargaming. Si puedes, prueba proporcionando un `tanque-inicial` de la línea al usar el comando."
+        },
+        "errors": {
+          "non_tech_tree": "# {tank} is not on the tech tree\n\nYou cannot research a premium/collector tank.",
+          "tier_1": "# {tank} is a tier I\n\nTier I tanks are always unlocked for free for all players.",
+          "already_researched": "# {tank} is already researched\n\nTry providing a `starting-tank` when using the command to view the totals for a line you have already researched.",
+          "start_end_equal": "# {tank} was provided twice\n\nMake sure `starting-tank` and `target-tank` are different.",
+          "tanks_not_on_line": "# {tank_1} and {tank_2} are not on the same line\n\nMake sure `starting-tank` and `target-tank` are on the same tech-tree line.",
+          "unordered": "# {tank_1} higher tiered to {tank_2}\n\nMake sure to provide {tank_2} as the `starting-tank` instead as it is the lower tiered tank."
+        }
+      },
+      "about": {
+        "name": "acerca",
+        "description": "Toda la información que necesitas sobre el bot",
+        "subcommands": {
+          "commands": {
+            "name": "comandos",
+            "description": "Lista de todos los comandos y sus descripciones",
+            "body": "# Comandos\n\nBlitzKit ofrece los siguientes comandos:\n\n"
+          },
+          "embeds": {
+            "name": "embeds",
+            "description": "Cómo funcionan los embeds"
+          },
+          "introduction": {
+            "name": "introducción",
+            "description": "Sobre el bot"
+          },
+          "invite": {
+            "name": "invitar",
+            "description": "Cómo invitar al bot"
+          },
+          "timezones": {
+            "name": "zonas horarias",
+            "description": "Cómo Blitzkrieg infiere y utiliza tu zona horaria"
+          },
+          "credits": {
+            "name": "créditos",
+            "description": "Personas que han ayudado a BlitzKit"
+          }
+        }
+      },
+      "breakdown": {
+        "name": "resumen",
+        "description": "Resumen de un período por tanques jugados",
+        "body": {
+          "total": "Total",
+          "battles": "Batallas",
+          "wn8": "WN8",
+          "winrate": "Tasa de victorias",
+          "damage": "Daño",
+          "unknown_tank": "Unknown tank {id}"
+        }
+      },
+      "debug": {
+        "name": "depurar",
+        "description": "Muestra más información sobre el bot",
+        "body": {
+          "title": "# Depuración\n\n",
+          "version": "Versión",
+          "shard": {
+            "label": "Fragmentar",
+            "default": "predeterminado"
+          },
+          "uptime": "Tiempo en línea"
+        }
+      },
+      "evolution": {
+        "name": "evolución",
+        "description": "Evolución de estadísticas",
+        "groups": {
+          "player": {
+            "name": "jugador",
+            "description": "Estadísticas del jugador"
+          },
+          "tank": {
+            "name": "tanque",
+            "description": "Estadísticas del tanque"
+          }
+        }
+      },
+      "inactive": {
+        "name": "inactivo",
+        "description": "Enumera a todos los jugadores inactivos en un clan por encima de un umbral",
+        "options": {
+          "threshold": {
+            "name": "umbral",
+            "description": "The number of days inactive (default: {days} days)"
+          }
+        },
+        "body": {
+          "subtitle": "Inactive for {days}+ days",
+          "listing": "{days} days"
+        }
+      },
+      "full_stats": {
+        "name": "estadísticas completas",
+        "description": "Estadísticas completas del juego",
+        "body": {
+          "cards": {
+            "games": {
+              "title": "Partidas",
+              "winrate": "Tasa de victorias",
+              "battles": "Batallas",
+              "wins_losses": "Victorias / derrotas"
+            },
+            "efficiency": {
+              "title": "Eficiencia",
+              "wn8": "WN8",
+              "survival": "Supervivencia",
+              "accuracy": "Precisión"
+            },
+            "lethality": {
+              "title": "Letalidad",
+              "average_damage": "Daño promedio",
+              "damage_per_tier": "Daño por nivel",
+              "damage_ratio": "Relación de daño",
+              "average_kills": "Promedio de bajas"
+            },
+            "miscellaneous": {
+              "title": "Misceláneo",
+              "average_tier": "Nivel promedio",
+              "average_spots": "Promedio de detecciones",
+              "average_xp": "Promedio de XP",
+              "kills_to_death_ratio": "Relación bajas-muertes"
+            }
+          }
+        }
+      },
+      "link": {
+        "name": "vincular",
+        "description": "Vincula tu cuenta de Blitz y Discord",
+        "body": {
+          "accounts_linked": "Cuentas vinculadas",
+          "no_role_permissions": {
+            "title": "{name} failed to verify",
+            "description": "No tengo permiso para administrar roles."
+          }
+        },
+        "embed": {
+          "title": "¿Cuenta incorrecta?",
+          "description": "Usa el comando de nuevo y selecciona un usuario de los resultados de búsqueda."
+        }
+      },
+      "search_clans": {
+        "name": "buscar clanes",
+        "description": "Buscar clanes",
+        "options": {
+          "limit": {
+            "name": "límite",
+            "description": "The max number of clan results (default: {limit})"
+          }
+        },
+        "body": {
+          "title": "Clan search for {search} in region {region}",
+          "no_results": "No se encontraron clanes"
+        }
+      },
+      "search_players": {
+        "name": "buscar jugadores",
+        "description": "Buscar jugadores",
+        "options": {
+          "limit": {
+            "name": "límite",
+            "description": "The max number of player results (default: {limit})"
+          }
+        },
+        "body": {
+          "title": "Player search for {search} in region {region}",
+          "no_results": "No se encontraron jugadores"
+        }
+      },
+      "rating_leaderboard": {
+        "name": "tabla de clasificación",
+        "description": "Estadísticas de batallas de clasificatoria",
+        "subcommands": {
+          "neighbors": {
+            "name": "vecinos",
+            "description": "Jugadores vecinos en la tabla de posiciones"
+          },
+          "league": {
+            "name": "liga",
+            "description": "Mejores jugadores de una liga"
+          }
+        },
+        "options": {
+          "limit": {
+            "name": "limite",
+            "description": "How many neighbors to display (default: {count})"
+          },
+          "season": {
+            "name": "temporada",
+            "description": "Número de temporada (predeterminado: actual)",
+            "choices": {
+              "current": "{season} (current)"
+            }
+          },
+          "league": {
+            "name": "liga",
+            "description": "La liga a mostrar"
+          }
+        },
+        "body": {
+          "top_players": "Top {count} players",
+          "no_participation": "# {player} didn't play rating in season {season}\n\nThis player did not participate in this season or did not get past calibration.",
+          "no_ongoing_season": "# No hay temporada en curso\n\nActualmente no hay ninguna temporada de clasificatoria.",
+          "deleted_player": "Deleted {id}",
+          "neighbors": "Vecinos de clasificatoria",
+          "more": "+ {count} more"
+        }
+      },
+      "today": {
+        "name": "hoy",
+        "description": "Tanques jugados hoy y estadísticas"
+      },
+      "stats": {
+        "name": "estadísticas",
+        "description": "Estadísticas rápidas para un período"
+      },
+      "owned_tanks": {
+        "name": "tanques en propiedad",
+        "description": "Muestra todos los tanques propios en un nivel",
+        "body": {
+          "title": "# {name}'s owned tier {tier} tanks\n\n"
+        }
+      },
+      "permissions": {
+        "name": "permisos",
+        "description": "Comprueba si el bot tiene los permisos requeridos para funcionar",
+        "body": {
+          "title": "# Permissions\n\n{body}",
+          "view_channels": "Ver canales: necesario para encontrar el mensaje en el cual el botón \"actualizar\" fue usado",
+          "read_message_history": "Leer historial de mensajes: necesario para encontrar el mensaje a actualizar",
+          "attach_files": "Adjuntar archivos: necesario para añadir imágenes a los comandos basados en estas",
+          "external_emojis": "Emoticonos externos: necesario para añadir emoticonos de banderas nacionales y clases de tanque"
+        }
+      },
+      "ping": {
+        "name": "ping",
+        "description": "Comprueba si el bot está vivo.",
+        "body": {
+          "pong": "Pong 🏓",
+          "pong_with_time": "Pong 🏓 - {time}ms"
+        },
+        "subcommands": {
+          "blitzkit": {
+            "name": "blitzkit",
+            "description": "Hacerle un ping a BlitzKit"
+          },
+          "wotb": {
+            "name": "wotb",
+            "description": "Hacerle un ping a World of Tanks Blitz"
+          }
+        }
+      },
+      "player_info": {
+        "name": "info del jugador",
+        "description": "Información básica sobre un jugador",
+        "body": {
+          "title": "{name}'s information",
+          "nickname": "Apodo",
+          "battles": "Batallas",
+          "winrate": "Tasa de victorias",
+          "account_id": "ID de cuenta",
+          "created": "Creado",
+          "last_battle": "Última batalla"
+        }
+      },
+      "rating": {
+        "name": "clasificatoria",
+        "description": "Estadísticas de clasificatoria del jugador",
+        "subcommands": {
+          "today": {
+            "name": "hoy",
+            "description": "Estadísticas de clasificatoria de hoy"
+          },
+          "season": {
+            "name": "temporada",
+            "description": "Estadísticas de clasificatoria de esta temporada"
+          }
+        },
+        "body": {
+          "subtitle": {
+            "today": "Estadísticas de clasificatoria de hoy",
+            "season": "Estadísticas de clasificatoria de esta temporada"
+          }
+        },
+        "errors": {
+          "no_participation": "# {name} hasn't played rating\n\nThis player hasn't participated in the rating gamemode this season.",
+          "unrecorded_stats": "# Estadísticas no disponibles actualmente\n\nWargaming podría estar sufriendo una caída del servidor. Si hay alguna temporada en curso, las estadísticas deberían estar disponibles en 24 horas."
+        }
+      }
+    }
+  },
+  "website": {
+    "redirect": {
+      "title": "301: moved permanently",
+      "body": "This page has moved. Redirecting..."
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Change BlitzKit settings",
+      "dev_mode": "Modo de desarrollador",
+      "language": "Idioma"
+    },
+    "common": {
+      "player_search": {
+        "hint": "Buscar jugadores...",
+        "no_results": "Sin resultados",
+        "searching": "Buscando..."
+      },
+      "copy_button": {
+        "copied": "Copiado!"
+      },
+      "tank_search": {
+        "select_dialog_title": "Search for tanks",
+        "swap_dialog_title": "Swap tank",
+        "clear_filters": "Clear filters",
+        "login": "Login to use this",
+        "search_bar_hint": "Buscar tanques...",
+        "recent": "Visto recientemente",
+        "select_all": "Seleccionar todo",
+        "count_singular": "1 tanque",
+        "count_plural": "{count} tanks",
+        "sorting_by": "Sorting by {name}",
+        "clear": "Limpiar",
+        "tier": "Tier {tier}",
+        "passive": "{name} (Passive)",
+        "active": "{name} (Active)",
+        "no_tanks_found": {
+          "body": "No se encontraron tanques.",
+          "search_again": "Intenta buscar de nuevo.",
+          "clear_filters": "Intenta limpiar los filtros."
+        },
+        "sort": {
+          "meta.none": "ninguno",
+          "survivability.health": "salud",
+          "survivability.viewRange": "Rango de vision",
+          "survivability.camouflageStill": "camuflaje estando quieto",
+          "survivability.camouflageMoving": "camuflaje en movimiento",
+          "survivability.camouflageShooting": "camuflaje al disparar",
+          "survivability.volume": "volumen",
+          "survivability.length": "largo",
+          "fire.dpm": "DPM estándar",
+          "fire.dpmPremium": "DPM prémium",
+          "fire.reload": "recargar",
+          "fire.caliber": "calibre",
+          "fire.standardPenetration": "penetración estándar",
+          "fire.premiumPenetration": "penetración prémium",
+          "fire.tertiaryPenetration": "tertiary penetration",
+          "fire.damage": "daño",
+          "fire.moduleDamage": "daño al módulo",
+          "fire.shellVelocity": "velocidad del proyectil",
+          "fire.shellRange": "rango del proyectil",
+          "fire.shellCapacity": "capacidad de proyectiles",
+          "fire.aimTime": "tiempo de apuntado",
+          "fire.dispersionStill": "dispersión estando quieto",
+          "fire.dispersionMoving": "dispersión en movimiento",
+          "fire.gunDepression": "depresión del cañón",
+          "fire.gunElevation": "elevación del cañón",
+          "maneuverability.forwardsSpeed": "velocidad hacia adelante",
+          "maneuverability.backwardsSpeed": "velocidad hacia atrás",
+          "maneuverability.power": "potencia",
+          "maneuverability.powerToWeight": "relación peso potencia",
+          "maneuverability.weight": "peso",
+          "maneuverability.traverseSpeed": "velocidad de desplazamiento"
+        },
+        "sort_dropdown": {
+          "label": "Ordenar",
+          "groups": {
+            "sort": {
+              "no_sort": "Sin ordenar",
+              "label": "Ordenar por",
+              "fire": "Fuego",
+              "maneuverability": "Maniobrabilidad",
+              "survivability": "Supervivencia"
+            },
+            "direction": {
+              "label": "Dirección",
+              "ascending": "Ascendente",
+              "descending": "Descendente"
+            }
+          }
+        }
+      },
+      "warnings": {
+        "test": "Los tanques en pruebas están sujetos a cambios y pueden no representar el producto final."
+      }
+    },
+    "home": {
+      "pwa": {
+        "title": "Install the BlitzKit App",
+        "new": "NEW",
+        "checking": "Checking compatibility...",
+        "instructions": "Instructions for Apple devices.",
+        "install": "Install",
+        "dismiss": "Dismiss"
+      },
+      "discord": {
+        "join_short": "Join cool people!",
+        "join_long": "Join super duper cool people!",
+        "action": "Discord"
+      },
+      "hero": {
+        "credit": "By {name} ❤️"
+      },
+      "hot_tanks": {
+        "title": "Tanques populares",
+        "subtitle": "Last {days} days"
+      },
+      "other_projects": {
+        "title": "Otros proyectos interesantes"
+      },
+      "help_translate": "Please help translate {name} to {language}!",
+      "seo_description": "Herramientas para todo lo que es World of Tanks Blitz"
+    },
+    "docs": {
+      "patches": {
+        "name": "BlitzKit Changelogs",
+        "seo_description": "Changelogs for BlitzKit Discord bot and website"
+      }
+    },
+    "tools": {
+      "playlist": {
+        "reset": "Restablecer",
+        "shuffle": "Shuffle",
+        "remove": "Remove played",
+        "tracking": "BlitzKit is tracking your battles",
+        "sort": {
+          "button": "Ordenar por",
+          "last_played": "Last played",
+          "least_played": "Least played"
+        },
+        "table": {
+          "index": "#",
+          "never": "Never",
+          "tank": "Tanque",
+          "last_played": "Last played",
+          "battles": "Career battles",
+          "unrecorded": "--",
+          "wins": "Victorias"
+        },
+        "large_warning": {
+          "title": "That's a lot of tanks!",
+          "description": "Are you sure you want to create a playlist of {count} tanks? That's {time} hours of gameplay at 50% winrate!",
+          "cancel": "Cancelar",
+          "proceed": "Proceed"
+        },
+        "generate": "Generate playlist",
+        "name": "Playlist",
+        "description": "Tank playlist generator",
+        "seo_description": "Don't know what to play in World of Tanks Blitz? Use BlitzKit Playlist to get suggestions!",
+        "button": "Generate",
+        "pool_size": "{count} possible tanks"
+      },
+      "mixer": {
+        "name": "Mixer",
+        "button": "Mix and match",
+        "description": "Mix tank modules",
+        "seo_description": "Mix and match hulls, turrets, and guns of tanks in World of Tanks Blitz",
+        "screenshot": "Screenshot",
+        "randomize": "Randomize"
+      },
+      "guess": {
+        "name": "Guess",
+        "button": "What could it be?",
+        "description": "Silhouette mini-game",
+        "seo_description": "Play a tank guessing game with a silhouette in World of Tanks Blitz",
+        "search": {
+          "placeholder": "Type to guess...",
+          "skip": "Skip",
+          "guess": "Guess",
+          "next": "Next",
+          "no_results": "Sin resultados"
+        },
+        "stats": "{correct} / {total} correct, {streak} streak",
+        "help": {
+          "title": "Partially reveal tank?",
+          "description": "Reveals the tank without showing the name. This round will be considered incorrect and break your streak!",
+          "cancel": "Cancelar",
+          "reveal": "Reveal"
+        },
+        "clear": "Limpiar",
+        "select_all": "Seleccionar todo",
+        "tier": "Tier {tier}"
+      },
+      "tankopedia": {
+        "search": "Search a stat...",
+        "name": "Tankopedia",
+        "button": "Encuentra tanques",
+        "description": "Enciclopedia de tanques de WOTB",
+        "seo_description": "Estadísticas, armaduras y más para todos los tanques en World of Tanks Blitz",
+        "tank_seo_title": "{name} - Tier {tier} {nationality} {class} | {website} Tankopedia | World of Tanks Blitz (WoTB)",
+        "tank_seo_description": "{name} armor, statistics, equipment, provisions, and more. {dpm} DPM, {alpha}hp alpha, {penetration}mm penetration, {speed}kph top speed, {health}hp health.",
+        "visualizers": {
+          "reload": {
+            "skip": "Skip"
+          },
+          "assault": {
+            "title": "Assault shells"
+          },
+          "rotator": {
+            "hull": "Hull",
+            "turret": "Turret",
+            "hard": "Hard",
+            "medium": "Medio",
+            "soft": "Suave",
+            "effective": "Effective"
+          },
+          "ricochet": {
+            "angle": "Angle",
+            "normalization": "Normalización",
+            "effective_angle": "Effective angle",
+            "armor": "Blindaje",
+            "no_ricochet": "Explosive shells don't ricochet"
+          },
+          "view_range": {
+            "camo": "Camo",
+            "ghost_factory": "Ghost Factory",
+            "dead_rail": "Dead Rail"
+          },
+          "flexibility": {
+            "yaw": "Yaw",
+            "pitch": "Pitch",
+            "min": "Min",
+            "max": "Max"
+          }
+        },
+        "sandbox": {
+          "poses": {
+            "hull_down": "Hull down",
+            "face_hug": "Cara a cara",
+            "default": "Predeterminado"
+          },
+          "settings": {
+            "armor": "Blindaje",
+            "green_penetration": "Penetración verde",
+            "hide_model_under_armor": "Ocultar modelo bajo la armadura",
+            "opaque": "Opaco",
+            "dev_wireframe": "DEV: wireframe"
+          },
+          "screenshot": {
+            "download": "Descargar",
+            "copy": "Copiar"
+          },
+          "model": {
+            "name": "Modelo"
+          },
+          "dynamic": {
+            "name": "Blindaje dinámico",
+            "custom_shell": {
+              "type": "Tipo",
+              "caliber": "Calibre",
+              "penetration": "Penetración",
+              "normalization": "Normalización",
+              "ricochet": "Rebote",
+              "explosion_radius": "Radio de Explosión",
+              "exit": "Salir",
+              "reset": "Restablecer"
+            },
+            "advanced": "Resaltado avanzado",
+            "shot_card": {
+              "element": {
+                "primary": "Primario",
+                "spaced": "Espaciado",
+                "external": "Externa",
+                "gap": "Brecha",
+                "gun": "Cañón",
+                "track": "Orugas"
+              },
+              "status": {
+                "penetration": "{damage}hp penetration",
+                "blocked": "Bloqueado",
+                "ricochet": "Rebote",
+                "splash": "{damage}hp splash"
+              },
+              "stats": {
+                "thickness_and_angle": "{thickness}mm {angle}°",
+                "nominal": "{thickness}mm nominal",
+                "ricochet_loss": "{loss}% penetration"
+              }
+            }
+          },
+          "static": {
+            "name": "Blindaje estatico",
+            "primary": "Primario",
+            "spaced": "Espaciado",
+            "external": "Externa",
+            "edit": {
+              "label": "Editar",
+              "reset": "Restablecer"
+            }
+          }
+        },
+        "meta": {
+          "back": "Volver",
+          "compare": "Comparar",
+          "swap": {
+            "button": "Intercambiar",
+            "title": "Intercambio de tanques"
+          },
+          "vanilla": "Vainilla",
+          "opentest": "Prueba abierta",
+          "full_name": "Nombre completo",
+          "nation": "Nación",
+          "class": "Clase",
+          "tier": "Nivel",
+          "type": "Tipo",
+          "dev_id": "DEV: ID",
+          "purchase": "Precio de compra",
+          "restoration": "Precio de restauración",
+          "sale": "Precio de venta",
+          "research": "Investigar experiencia"
+        },
+        "tech_tree": {
+          "title": "Árbol tecnológico",
+          "battle": "1 batalla",
+          "battles": "{count} battles",
+          "route": "Route {index} of {count}"
+        },
+        "game_modes": {
+          "title": "Habilidades del modo de juego"
+        },
+        "review": {
+          "title": "Vídeos de reseña",
+          "join": "Apply to {name} YouTuber program"
+        },
+        "configuration": {
+          "title": "",
+          "modules": {
+            "title": "Módulos",
+            "stock": "Base",
+            "upgrade": "Mejorar"
+          },
+          "equipment": {
+            "title": "Equipo",
+            "clear": "Limpiar"
+          },
+          "provisions": {
+            "title": "Provisiones",
+            "clear": "Limpiar"
+          },
+          "consumables": {
+            "title": "Consumibles",
+            "clear": "Limpiar",
+            "info": "Consumibles amarillos no afectan las estadísticas."
+          },
+          "skills": {
+            "title": "Habilidades de tripulación",
+            "clear": "Limpiar",
+            "maximize": "Maximizar",
+            "info": "Las habilidades en amarillo solo se aplican en circunstancias especiales. Mantenga el espacio para cambiar rápidamente entre los niveles 0 y 7."
+          },
+          "miscellaneous": {
+            "title": "Misceláneo"
+          }
+        },
+        "characteristics": {
+          "title": "Características",
+          "compare": {
+            "label": "Comparar con",
+            "class": "Tier {tier} {class}",
+            "tier": "All of tier {tier}",
+            "all": "Todos los tanques"
+          },
+          "values": {
+            "shell_index": "Shell {index}",
+            "at_distance": "At {distance}m",
+            "at_distance_slider_label": "Distancia",
+            "dispersion_at_distance": "Dispersion at {distance}m",
+            "gun_flexibility": "Flexibilidad del arma",
+            "speed": "Velocidad",
+            "terrain_coefficients": "Coeficientes de terreno",
+            "raw_terrain_coefficients": "Coeficientes de terreno en bruto",
+            "power_to_weight_ratio": "Relación peso-potencia",
+            "hull_traverse_speed": "Velocidad de rotación del casco",
+            "camouflage": "Camuflaje",
+            "reload": "Recarga",
+            "crewCount": "Cantidad de tripulantes",
+            "shellNormalization": "Normalización",
+            "shellRicochet": "Rebote",
+            "dpm": "DPM",
+            "dpmEffective": "Effective at 60s",
+            "shells": "Proyectiles",
+            "mostOptimalShellIndex": "Proyectil más óptimo",
+            "shellReloads": "Reloads",
+            "shellReload": "Recarga",
+            "intraClip": "Intra-clip",
+            "caliber": "Calibre",
+            "penetration": "Penetración",
+            "damage": "Daño",
+            "damageWithoutAssault": "Damage without assault shells",
+            "clipDamage": "Clipping potential",
+            "moduleDamage": "Daño a módulos",
+            "explosionRadius": "Radio de Explosión",
+            "shellVelocity": "Velocidad del proyectil",
+            "aimTime": "Tiempo de apuntado",
+            "dispersion": "Quieto",
+            "dispersionMoving": "En movimiento",
+            "dispersionHullTraversing": "Hull traversing",
+            "dispersionTurretTraversing": "Turret traversing",
+            "dispersionShooting": "Disparando",
+            "dispersionGunDamaged": "Arma dañada",
+            "gunDepression": "Depresión",
+            "gunElevation": "Elevación",
+            "gunFrontalDepression": "Depresión frontal",
+            "gunFrontalElevation": "Elevación frontal",
+            "gunRearDepression": "Depresión trasera",
+            "gunRearElevation": "Elevación trasera",
+            "azimuthLeft": "Azimuth left",
+            "azimuthRight": "Azimuth right",
+            "speedForwards": "Avance",
+            "speedBackwards": "Marcha atrás",
+            "hardTerrainCoefficient": "Duro",
+            "hardTerrainCoefficientRaw": "Duro",
+            "mediumTerrainCoefficient": "Medio",
+            "mediumTerrainCoefficientRaw": "Medio",
+            "softTerrainCoefficient": "Suave",
+            "softTerrainCoefficientRaw": "Suave",
+            "enginePower": "Potencia del motor",
+            "powerToWeightRatioHardTerrain": "Duro",
+            "powerToWeightRatioMediumTerrain": "Medio",
+            "powerToWeightRatioSoftTerrain": "Suave",
+            "weight": "Peso",
+            "turretTraverseSpeed": "Velocidad de recorrido de torreta",
+            "gunTraverseSpeed": "Velocidad de recorrido del cañón",
+            "hullTraverseHardTerrain": "Duro",
+            "hullTraverseMediumTerrain": "Medio",
+            "hullTraverseSoftTerrain": "Suave",
+            "health": "Salud",
+            "fireChance": "Probabilidad de incendio",
+            "viewRange": "Rango de visión",
+            "camouflageStill": "Quieto",
+            "camouflageMoving": "En movimiento",
+            "camouflageShootingStill": "Quieto",
+            "camouflageShootingMoving": "En movimiento",
+            "camouflageCaughtOnFire": "Atrapado en fuego",
+            "width": "Ancho",
+            "height": "Altura",
+            "length": "Largo",
+            "volume": "Volumen",
+            "shellRange": "Rango del proyectil",
+            "shellCapacity": "Capacidad de proyectiles",
+            "gunType": "Tipo de cañón",
+            "penetrationAt250m": "Penetración a 250 m",
+            "burstShells": "Burst shell count",
+            "burstInterShell": "Burst inter-shell"
+          }
+        },
+        "firepower": {
+          "title": "Potencia de fuego"
+        },
+        "crew": {
+          "title": "Entrenamiento de la tripulación",
+          "info": "representa los otros roles que un miembro de la tripulación puede asumir.",
+          "count": "Número de tripulaciones",
+          "commander": "Comandante",
+          "gunner": "Artillero",
+          "driver": "Conductor",
+          "radioman": "Operador de Radio",
+          "loader": "Cargador"
+        },
+        "maneuverability": {
+          "title": "Maniobrabilidad"
+        },
+        "survivability": {
+          "title": "Supervivencia"
+        }
+      },
+      "compare": {
+        "name": "Comparar",
+        "button": "Comparar tanques",
+        "description": "Comparar estadísticas del tanque",
+        "seo_description": "Comparar estadísticas y equipamientos de tanques en World of Tanks Blitz",
+        "actions": {
+          "add": {
+            "button": "Añadir",
+            "title": "Añadir tanques",
+            "description": "Selecciona los tanques para añadir a la comparación"
+          },
+          "clear": "Limpiar",
+          "deltas": {
+            "none": "Sin deltas",
+            "percentage": "Porcentaje",
+            "absolute": "Absoluto"
+          }
+        },
+        "no_tanks": {
+          "title": "No hay tanques seleccionados",
+          "body": "Pulse el botón Añadir para empezar"
+        },
+        "table": {
+          "equipment": {
+            "clear": "Limpiar",
+            "apply_to_all": "Aplicar a todo"
+          },
+          "skills": {
+            "clear": "Limpiar",
+            "maximize": "Maximizar"
+          },
+          "modules": {
+            "stock": "Base",
+            "upgrade": "Mejorar"
+          },
+          "provisions": {
+            "clear": "Clear this tank",
+            "clear_all": "Clear all tanks"
+          },
+          "consumables": {
+            "clear": "Clear this tank",
+            "clear_all": "Clear all tanks"
+          }
+        }
+      },
+      "performance": {
+        "name": "Rendimiento",
+        "button": "Ver tanques",
+        "description": "Estadísticas de rendimiento del tanque",
+        "seo_description": "Los mejores tanques y su rendimiento en World of Tanks Blitz",
+        "estimation": {
+          "body": "Estimated stats based on {count} players. Updated {age} ago.",
+          "hours": "{count} hours",
+          "minutes": "{count} minutes"
+        },
+        "player_count": {
+          "label": "Contador de jugadores"
+        },
+        "table": {
+          "tanks": {
+            "header": "Tanque",
+            "total": "Total"
+          },
+          "stats": {
+            "winrate": "Tasa de victorias",
+            "players": "Jugadores",
+            "damage": "Daño",
+            "survival": "Supervivencia",
+            "xp": "EXP",
+            "kills": "Bajas",
+            "spots": "Detectados",
+            "accuracy": "Precisión",
+            "shots": "Disparos",
+            "hits": "Aciertos",
+            "damage_ratio": "Relación de daño",
+            "damage_taken": "Daño recibido",
+            "capture_points": "Puntos de captura"
+          }
+        }
+      },
+      "gallery": {
+        "name": "Galería",
+        "button": "Explorar todo",
+        "description": "Avatares para los jugadores de WOTB",
+        "seo_description": "Todos los avatares del jugador en World of Tanks Blitz",
+        "last_updated": "Last updated on {time}",
+        "search": {
+          "hint": "Buscar avatares...",
+          "results": "{count} avatars"
+        }
+      },
+      "session": {
+        "name": "Sesión",
+        "button": "Iniciar seguimiento",
+        "description": "Estadísticas de sesión en vivo",
+        "seo_description": "Sigue tus estadísticas en tiempo real mientras juegas a World of Tanks Blitz",
+        "search": {
+          "lookup": "Busca a un jugador para empezar",
+          "hint": "Busca jugadores...",
+          "searching": "Buscando...",
+          "no_results": "No se encontraron jugadores"
+        },
+        "controls": {
+          "title": "Tracking {name}",
+          "subtitle": "Since {time}",
+          "reset": "Restablecer",
+          "change": "Change"
+        },
+        "no_cc": {
+          "title": "You're attempting to track a CC account",
+          "body": "CC (community contributor) accounts do not have public tank statistics. We are in the process of adding embeds for CC accounts, stay tuned.",
+          "alright": "Alright"
+        },
+        "no_battles": {
+          "title": "No battles",
+          "hint": "Sigue adelante y juega una partida"
+        },
+        "table": {
+          "tank": "Tanque",
+          "total": "Total",
+          "remove": "Remover"
+        }
+      },
+      "tier_list": {
+        "name": "Tier list",
+        "button": "Rank tanks",
+        "description": "Rank Blitz tanks",
+        "seo_description": "Explora las listas de clasificación de los tanques de mejor a peor, basadas en las calificaciones de los jugadores y el rendimiento estadístico en World of Tanks Blitz",
+        "buttons": {
+          "reset": "Restablecer",
+          "share": "Compartir"
+        }
+      },
+      "embed": {
+        "name": "Embed",
+        "button": "Create now",
+        "description": "Embeds for streaming",
+        "seo_description": "Create embeds for streaming World of Tanks Blitz with extreme customization",
+        "coming_soon": "More embeds coming soon.",
+        "suggest": "Sugerir ideas.",
+        "preview": {
+          "title": "Example preview",
+          "upload": "Upload test background"
+        },
+        "configuration": {
+          "import": {
+            "title": "Importar",
+            "description": "Pega tu URL actual si ya tienes una para importar la configuración",
+            "hint": "Pegar URL...",
+            "apply": "Aplicar",
+            "idiot_title": "URL inválida",
+            "idiot_description": "Intenta pegar la URL que BlitzKit generó anteriormente, ¡Torpe!",
+            "idiot_button": "Okay, my bad"
+          },
+          "export": {
+            "title": "Exportar",
+            "description": "Copiar todas las propiedades para tu software de streaming",
+            "generate": {
+              "button": "Generar URL",
+              "title": "Generar URL",
+              "subtitle": "Buscar una cuenta para seguir",
+              "cancel": "Cancelar",
+              "success": {
+                "title": "Copiar URL",
+                "info": "Generated the URL for {name}. The embed will start tracking as soon as the URL is pasted. Reset at any time by right-clicking on PC or long-pressing on mobile and then selecting \"Reset\".",
+                "back": "Volver",
+                "copy": "Copiar URL"
+              }
+            },
+            "css": "Copiar CSS",
+            "width": "Copiar ancho",
+            "height": "Copiar altura",
+            "framerate": "Copy Framerate"
+          },
+          "customize": {
+            "title": "Personalizar",
+            "reset": "Restablecer",
+            "description": "Bells and whistles of your embed"
+          }
+        },
+        "types": {
+          "breakdown": {
+            "name": "Desglose",
+            "options": {
+              "width": "Ancho",
+              "height": "Altura",
+              "showTotal": "Mostrar total",
+              "listGap": "List gap",
+              "listMaxTanks": "Max tanks",
+              "cardRadius": "Card radius",
+              "cardHeaderBackgroundColor": "Card header background color",
+              "cardHeaderPadding": "Card header padding",
+              "cardTitle": "Card title",
+              "cardTitleTypeColor": "Card title type color",
+              "cardTitleClassIcon": "Card title class icon",
+              "cardBodyBackgroundColor": "Card body background color",
+              "cardBodyPadding": "Card body padding",
+              "columnGap": "Espacio entre columnas",
+              "columnValue": "Valor de columna",
+              "columnLabel": "Etiqueta de columna",
+              "column1": "Columna 1",
+              "column2": "Columna 2",
+              "column3": "Columna 3",
+              "column4": "Columna 4",
+              "column1CustomLabel": "Etiqueta de la columna 1",
+              "column2CustomLabel": "Etiqueta de la columna 2",
+              "column3CustomLabel": "Etiqueta de la columna 3"
+            }
+          }
+        }
+      },
+      "charts": {
+        "name": "Gráficos",
+        "button": "Nerd out",
+        "description": "Lots of graphs",
+        "seo_description": "Gráficos y tablas sobre todo lo relacionado con tanques, jugadores y eventos en World of Tanks Blitz"
+      },
+      "rating": {
+        "name": "Rating",
+        "button": "View leaderboard",
+        "description": "Full rating leaderboard",
+        "seo_description": "Live and archived full rating leaderboard for World of Tanks Blitz"
+      },
+      "discord": {
+        "name": "Discord bot",
+        "button": "Install now",
+        "description": "Estadísticas en Discord",
+        "seo_description": "Obtén estadísticas en Discord con el bot de Discord de BlitzKit"
+      },
+      "more": {
+        "name": "Más próximamente",
+        "button": "Join Discord",
+        "description": "What we're making",
+        "seo_description": "What we're making with BlitzKit"
+      },
+      "players": {
+        "name": "Jugadores",
+        "button": "Lookup player",
+        "description": "Periodical player statistics",
+        "seo_description": "Periodical player statistics in World of Tanks Blitz"
+      },
+      "home": {
+        "name": "Home",
+        "button": "Get started",
+        "description": "Get started with BlitzKit",
+        "seo_description": "Get started with BlitzKit"
+      },
+      "api": {
+        "name": "API",
+        "button": "To the docs",
+        "description": "BlitzKit hosted API",
+        "seo_description": "BlitzKit hosted static API for World of Tanks Blitz"
+      }
+    },
+    "footer": {
+      "motto": "Todo sobre World of Tanks Blitz",
+      "copyright": "No afiliado con Wargaming u otros servicios",
+      "about": {
+        "title": "About",
+        "credits": "Credits",
+        "discord": "Discord",
+        "github": "GitHub",
+        "patches": "Parches"
+      },
+      "legal": {
+        "title": "Legal",
+        "privacy": "Política de Privacidad",
+        "terms": "Términos del servicio"
+      }
+    }
+  }
+}
